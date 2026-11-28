@@ -75,9 +75,9 @@ done
 #### running mapping for a single sample ####
 bwa mem -t 8 \
     GCA_031876335.1_mHipLar1.pri_genomic.fna \
-    ../3_trimmed/HF_2_S217_L008_R1_001_val_1.fq.gz \
-    ../3_trimmed/HF_2_S217_L008_R2_001_val_2.fq.gz \
-    > HF_1_S216_L008_aligned_reads.sam
+    ../3_trimmed/HD_9_S215_L008_R1_001_val_1.fq.gz \
+    ../3_trimmed/HD_9_S215_L008_R2_001_val_2.fq.gz \
+    > HD_9_S215_L008_aligned_reads.sam
 
 
 ###### checking mapping statistics ######
