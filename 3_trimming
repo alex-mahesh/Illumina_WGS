@@ -12,3 +12,4 @@ for file in *_R1_*.fastq.gz; do
 done
 
 // here the trimmed files will be stored in another folder named "3_trimmed".
+
