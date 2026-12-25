@@ -140,6 +140,18 @@ gatk MarkDuplicates \
 -M HD_4_S214_L008_duplication_metrics.txt \
 --REMOVE_DUPLICATES true
 
+##################################### doing mark duplicates for a single sample#####################################
+
+gatk MarkDuplicates \
+    -I HD_9_S215_L008_aligned_reads_sorted.bam \
+    -O HD_9_S215_L008_aligned_reads_sorted_deduplicated.bam \
+    -M HD_9_S215_L008_duplication_metrics.txt \
+    --REMOVE_DUPLICATES true
+############################################## indexing the deduplicated bam file (for a single sample)#########################################
+samtools index HD_9_S215_L008_aligned_reads_sorted_deduplicated.bam
+
+#################################################################################
+
 ### estimating coverage using qualimap ##
 conda create -n qualimap -c bioconda qualimap    
 
